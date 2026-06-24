@@ -1,0 +1,35 @@
+.box1 {
+    background-color: red;
+    margin-left: 20px;
+    padding: 20px;
+}
+.box2 {
+    background-color: blue;
+    margin-right: 20px;
+    padding: 20px;
+}   
+.box3 {
+    margin-top: 20px;
+    padding: 20px;
+    background-color: green;
+}
+
+.box1, .box2, .box3 {
+    border: 1px solid black;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    text-decoration: none;
+    color: pink;   
+    font-family: 'Courier New', Courier, monospace;
+}
+h1 {
+    margin: 20px;
+    color: brown;
+}
+
+p {
+    font-family:Georgia, 'Times New Roman', Times, serif;
+}

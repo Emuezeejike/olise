@@ -1,0 +1,31 @@
+.container {
+    background: linear-gradient(to right, #e1e0df, #000000);
+    height: 100vh;
+    width: 100vw;
+}
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+.nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+.texticon {
+    margin-right: 200px;
+}
+.black {
+    background-color: black;
+    color: white;
+    padding: 20px;
+}
